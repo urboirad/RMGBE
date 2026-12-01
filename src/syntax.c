@@ -165,7 +165,7 @@ int syntax_tokenize(const char *line, Token *out, int max_tokens, SyntaxState *s
             const char *start = p;
             while (isalnum((unsigned char)*p) || *p == '_') p++;
             int len = (int)(p - start);
-            TokenType type = TOK_DEFAULT;
+            SyntaxTokenType type = TOK_DEFAULT;
             if (match_word(start, len, c_keywords))   type = TOK_KEYWORD;
             else if (match_word(start, len, c_types)) type = TOK_TYPE;
             if (count < max_tokens) {
@@ -193,7 +193,7 @@ int syntax_tokenize(const char *line, Token *out, int max_tokens, SyntaxState *s
 }
 
 // ---- Drawing ----------------------------------------------------------------
-void token_color(TokenType type, float *cr, float *cg, float *cb) {
+void token_color(SyntaxTokenType type, float *cr, float *cg, float *cb) {
     switch (type) {
         case TOK_KEYWORD:  *cr = g_theme.keyword.r;  *cg = g_theme.keyword.g;  *cb = g_theme.keyword.b;  return;
         case TOK_TYPE:     *cr = g_theme.type.r;     *cg = g_theme.type.g;     *cb = g_theme.type.b;     return;

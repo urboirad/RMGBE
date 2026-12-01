@@ -7,6 +7,7 @@
 #ifdef _WIN32
 #include <windows.h>
 #include <process.h>
+#include <io.h>
 #else
 #include <unistd.h>
 #include <sys/stat.h>

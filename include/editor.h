@@ -19,7 +19,7 @@
 typedef struct {
     int       start;
     int       len;
-    TokenType type;
+    SyntaxTokenType type;
 } CachedToken;
 
 typedef struct {
