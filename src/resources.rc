@@ -1,9 +1,9 @@
 #include <winver.h>
 #include <winuser.h>
 
-1 ICON "assets/rmgbe.ico"
-2 RCDATA "assets/rmgbe_startup.mp3"
-1 RT_MANIFEST "RMGBE.manifest"
+1 ICON "../assets/rmgbe.ico"
+2 RCDATA "../assets/rmgbe_startup.mp3"
+1 RT_MANIFEST "../src/RMGBE.manifest"
 
 VS_VERSION_INFO VERSIONINFO
 FILEVERSION    0,3,1,0
