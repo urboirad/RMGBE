@@ -10,12 +10,12 @@ typedef enum {
     TOK_COMMENT,
     TOK_PREPROC,
     TOK_OPERATOR,
-} TokenType;
+} SyntaxTokenType;
 
 typedef struct {
     const char *start;
     int         len;
-    TokenType   type;
+    SyntaxTokenType type;
 } Token;
 
 // Tracks whether we're inside a /* */ block comment across lines.
@@ -28,7 +28,7 @@ typedef struct SyntaxState {
 int syntax_tokenize(const char *line, Token *out, int max_tokens, SyntaxState *state);
 
 // Get theme color for a token type.
-void token_color(TokenType type, float *r, float *g, float *b);
+void token_color(SyntaxTokenType type, float *r, float *g, float *b);
 
 // Draw a line with syntax-highlighted colors at (x, y).
 void draw_text_highlighted(const char *line, float x, float y,

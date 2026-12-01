@@ -46,6 +46,12 @@ else()
 endif()
 
 target_include_directories(RMGBE PRIVATE include vendor)
+if(WIN32)
+    target_include_directories(RMGBE PRIVATE
+        ${CMAKE_CURRENT_SOURCE_DIR}
+        ${CMAKE_CURRENT_SOURCE_DIR}/src
+    )
+endif()
 
 # Find GLFW
 find_package(glfw3 QUIET)
