@@ -6,8 +6,8 @@
 1 RT_MANIFEST "../src/RMGBE.manifest"
 
 VS_VERSION_INFO VERSIONINFO
-FILEVERSION    0,3,1,0
-PRODUCTVERSION 0,3,1,0
+FILEVERSION    0,3,3,0
+PRODUCTVERSION 0,3,3,0
 FILEFLAGSMASK  VS_FFI_FILEFLAGSMASK
 FILEFLAGS      0x0L
 FILEOS         VOS_NT_WINDOWS32
@@ -20,11 +20,11 @@ BEGIN
         BEGIN
             VALUE "CompanyName",      "no-ad technologies"
             VALUE "FileDescription",  "Rick's Minimal Gap Buffer Editor"
-            VALUE "FileVersion",      "0.3.1"
+            VALUE "FileVersion",      "0.3.3"
             VALUE "InternalName",     "RMGBE"
             VALUE "OriginalFilename", "RMGBE.exe"
             VALUE "ProductName",      "RMGBE"
-            VALUE "ProductVersion",   "0.3.1"
+            VALUE "ProductVersion",   "0.3.3"
         END
     END
     BLOCK "VarFileInfo"
