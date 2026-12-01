@@ -154,7 +154,7 @@ RMGBE stays small by using a few deliberately simple data structures:
 
 ## Known Limitations
 
-- The editor refuses to load files larger than 256 MiB, and the line index is capped at 4096 lines. Longer files are not fully navigable.
+- The editor can't load files larger than 256 MiB, and the line index is capped at 4096 lines. Longer files are not fully navigable.
 - The embedded glyph atlas covers Latin-1. Other Unicode characters are preserved in the file but are displayed as `?`.
 - Tab width is fixed at 4 columns. Tabs are stored as tab characters and only expanded for display, so editing inside a tab stop can feel coarse.
 - CRLF is tracked per file but mixed line endings are normalized: a file containing both CRLF and LF is saved uniformly with the detected style.
